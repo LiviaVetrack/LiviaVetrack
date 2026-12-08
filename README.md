@@ -50,10 +50,11 @@ Também me dedico a **análise de dados**, Python, HTML, CSS, Excel e Power BI.
 
 <h2 align="center">Objetivos atuais</h2>
 
-- 📚 Seguir aprendendo
-- 💻 Criar projetos práticos
-- 🚀 Conquistar novas oportunidades em TI
-
----
+```console
+livia@portfolio:~$ cat objetivos.txt
+> Seguir aprendendo
+> Criar projetos práticos
+> Conquistar novas oportunidades em TI
+```
 
 <p align="center"><i>Obrigada pela visita! Vamos conversar?</i></p>
